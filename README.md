@@ -1,2 +1,2 @@
 # chetan-delta
-this is a chetan-delta project
+this is a chetan-delta project.
